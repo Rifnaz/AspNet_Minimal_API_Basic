@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SYAjPfrn80c=",
+  "dgSpecHash": "LO/wp566UpQ=",
   "success": true,
-  "projectFilePath": "E:\\CSharp Workspace\\ASPNETCore\\MyNewApp\\MyNewApp.csproj",
+  "projectFilePath": "E:\\CSharp Workspace\\AspNet_Minimal_API_Basic\\MyNewApp\\MyNewApp.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
